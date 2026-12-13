@@ -1,0 +1,30 @@
+{
+  "_comentario": "Edita este archivo y pulsa R en el menú de CyberRadio (o reinicia). Las URLs de abajo son FICTICIAS: sustitúyelas por streams MP3 reales (Icecast/Shoutcast). Campos opcionales: lyricsUrl, lyricsOffsetMs, mode (live|loop), durationSeconds.",
+  "stations": [
+    {
+      "id": "neon_fm",
+      "name": "NEON FM",
+      "streamUrl": "https://tu-servidor.example/neonfm.mp3",
+      "logoUrl": "builtin:neon",
+      "color": "#00F0FF"
+    },
+    {
+      "id": "glitch_88",
+      "name": "GLITCH 88",
+      "streamUrl": "https://tu-servidor.example/glitch88.mp3",
+      "logoUrl": "builtin:glitch",
+      "color": "#FF2D95"
+    },
+    {
+      "id": "chrome_wave",
+      "name": "CHROME WAVE",
+      "streamUrl": "https://tu-servidor.example/chromewave.mp3",
+      "logoUrl": "builtin:chrome",
+      "color": "#B26BFF",
+      "lyricsUrl": "https://tu-servidor.example/letras/chromewave.lrc",
+      "lyricsOffsetMs": 0,
+      "mode": "loop",
+      "durationSeconds": 213
+    }
+  ]
+}
